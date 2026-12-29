@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    image: nenu-money-dashboard
+    ports:
+      - "8000:8000"
+    volumes:
+      - money-db:/app/var # keeps the database (and user corrections) between restarts
+    restart: unless-stopped
+
+volumes:
+  money-db:

@@ -1,0 +1,13 @@
+{
+  "name": "nenu-money-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Money dashboard: imports a bank CSV and a credit card JSON and shows income and expenses.",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "test": "node scripts/start.mjs --test"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
