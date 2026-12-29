@@ -1,0 +1,2 @@
+# The data files must stay byte-for-byte as delivered (the bank CSV uses CRLF line endings).
+data/* -text
